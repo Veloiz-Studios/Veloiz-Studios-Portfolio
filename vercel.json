@@ -9,6 +9,14 @@
     {
       "source": "/november/",
       "destination": "/november.html"
+    },
+    {
+      "source": "/bella-beauty-studio",
+      "destination": "/bella-beauty-studio.html"
+    },
+    {
+      "source": "/bella-beauty-studio/",
+      "destination": "/bella-beauty-studio.html"
     }
   ]
 }
