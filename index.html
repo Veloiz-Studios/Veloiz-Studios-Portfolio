@@ -239,26 +239,47 @@ body.hovering #cur-dot{transform:translate(-50%,-50%) scale(0)}
 .stat-num{font-size:clamp(32px,4vw,52px);font-weight:600;letter-spacing:-.04em;line-height:1}
 .stat-lbl{font-size:12px;color:rgba(255,255,255,.3);letter-spacing:.08em;margin-top:8px;text-transform:uppercase}
 
+/* SERVICES */
+.services-sec{padding:100px 0;border-top:1px solid rgba(255,255,255,.07)}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.07);margin-top:20px}
+.service-card{background:#000;padding:48px 36px;display:flex;flex-direction:column;justify-content:space-between;transition:background .25s}
+.service-card:hover{background:#060606}
+.service-num{font-size:11px;font-family:monospace;letter-spacing:.18em;color:rgba(255,255,255,.3);margin-bottom:16px}
+.service-title{font-size:22px;font-weight:600;letter-spacing:-.02em;color:#fff;margin-bottom:14px}
+.service-desc{font-size:14px;color:rgba(255,255,255,.55);line-height:1.75;margin-bottom:24px}
+.service-feats{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:32px;flex:1}
+.service-feats li{font-size:13px;color:rgba(255,255,255,.65);display:flex;gap:10px;line-height:1.6}
+.service-feats li::before{content:'—';color:rgba(255,255,255,.25);flex-shrink:0}
+.service-badge{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.1);padding:6px 12px;border-radius:100px;width:fit-content;background:rgba(255,255,255,.02)}
+
 /* PRICING */
 .pricing-sec{padding:100px 0;border-top:1px solid rgba(255,255,255,.07)}
 .pricing-header{margin-bottom:64px}
-.pricing-sub{font-size:15px;color:rgba(255,255,255,.4);max-width:480px;margin-top:16px;line-height:1.75}
+.pricing-sub{font-size:15px;color:rgba(255,255,255,.5);max-width:540px;margin-top:16px;line-height:1.75}
 .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.07)}
-.p-card{background:#000;padding:40px 32px;transition:background .25s}
+.p-card{background:#000;padding:40px 32px;display:flex;flex-direction:column;justify-content:space-between;transition:background .25s}
 .p-card:hover{background:#080808}
-.p-card.feat{background:#070707;border-top:2px solid rgba(255,255,255,.22)}
-.p-name{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.28);margin-bottom:28px}
-.p-price{font-size:clamp(28px,4vw,44px);font-weight:300;letter-spacing:-.03em;margin-bottom:4px}
-.p-period{font-size:12px;color:rgba(255,255,255,.3);margin-bottom:36px}
-.p-feats{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:40px}
-.p-feats li{font-size:13px;color:rgba(255,255,255,.45);display:flex;gap:10px;align-items:flex-start}
-.p-feats li::before{content:'—';color:rgba(255,255,255,.18);flex-shrink:0}
-.p-btn{width:100%;padding:12px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;background:transparent;border:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.5);cursor:pointer;transition:all .25s;font-family:inherit;position:relative;overflow:hidden}
+.p-card.feat{background:#070707;border-top:2px solid rgba(255,255,255,.35)}
+.p-badge{display:inline-flex;align-items:center;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.15);padding:3px 10px;border-radius:100px;margin-bottom:16px;width:fit-content}
+.p-name{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:18px}
+.p-price{font-size:clamp(28px,4vw,44px);font-weight:400;letter-spacing:-.03em;margin-bottom:4px;color:#fff}
+.p-period{font-size:12px;color:rgba(255,255,255,.35);margin-bottom:32px}
+.p-feats{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:32px;flex:1}
+.p-feats li{font-size:13px;color:rgba(255,255,255,.65);display:flex;gap:10px;align-items:flex-start;line-height:1.6}
+.p-feats li::before{content:'—';color:rgba(255,255,255,.25);flex-shrink:0}
+.p-note{font-size:11px;color:rgba(255,255,255,.35);line-height:1.6;margin-bottom:24px;padding-top:16px;border-top:1px solid rgba(255,255,255,.06)}
+.p-btn{width:100%;padding:12px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;background:transparent;border:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.7);cursor:pointer;transition:all .25s;font-family:inherit;position:relative;overflow:hidden}
 .p-btn::before{content:'';position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
 .p-btn span{position:relative;z-index:1}
 .p-btn:hover{border-color:#fff;color:#000}
 .p-btn:hover::before{transform:scaleX(1)}
-.addons{margin-top:40px;padding-top:28px;border-top:1px solid rgba(255,255,255,.06);text-align:center;font-size:13px;color:rgba(255,255,255,.25);letter-spacing:.04em}
+.pricing-adv{margin-top:40px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.02);padding:36px;border-radius:4px}
+.p-adv-inner{display:flex;justify-content:space-between;align-items:center;gap:32px}
+.p-adv-badge{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:8px}
+.p-adv-title{font-size:20px;font-weight:600;letter-spacing:-.02em;margin-bottom:8px;color:#fff}
+.p-adv-desc{font-size:14px;color:rgba(255,255,255,.55);line-height:1.7;max-width:540px}
+.p-adv-actions{display:flex;gap:16px;align-items:center;flex-shrink:0}
+.addons{margin-top:40px;padding-top:28px;border-top:1px solid rgba(255,255,255,.06);text-align:center;font-size:13px;color:rgba(255,255,255,.45);letter-spacing:.04em}
 
 /* TESTIMONIALS */
 .testi-sec{padding:120px 0;border-top:1px solid rgba(255,255,255,.07)}
@@ -288,7 +309,7 @@ body.hovering #cur-dot{transform:translate(-50%,-50%) scale(0)}
 .faq-plus{font-size:18px;color:rgba(255,255,255,.25);transition:transform .3s,color .25s;flex-shrink:0;display:inline-block}
 .faq-item.open .faq-plus{transform:rotate(45deg);color:rgba(255,255,255,.6)}
 .faq-a{font-size:14px;color:rgba(255,255,255,.38);line-height:1.8;max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s}
-.faq-item.open .faq-a{max-height:180px;padding-bottom:24px}
+.faq-item.open .faq-a{max-height:500px;padding-bottom:24px;color:rgba(255,255,255,.65)}
 
 /* NOVEMBER CAMPAIGN TEASER */
 .nov-teaser{padding:0;border-top:1px solid rgba(255,255,255,.07);border-bottom:1px solid rgba(255,255,255,.07);position:relative;overflow:hidden;background:#000}
@@ -355,7 +376,10 @@ body.hovering #cur-dot{transform:translate(-50%,-50%) scale(0)}
   .w{padding:0 20px}
   .testi-grid{grid-template-columns:1fr;gap:16px}
   .stmt-bottom{flex-direction:column;align-items:flex-start;gap:32px}
-  .three-h-inner,.proc-header,.about-grid,.work-grid,.pricing-grid,.faq-layout,.footer-top{grid-template-columns:1fr}
+  .three-h-inner,.proc-header,.about-grid,.work-grid,.services-grid,.pricing-grid,.faq-layout,.footer-top{grid-template-columns:1fr}
+  .p-adv-inner{flex-direction:column;align-items:flex-start;gap:24px}
+  .p-adv-actions{flex-direction:column;align-items:flex-start;width:100%}
+  .p-adv-actions .btn-pill{width:100%;text-align:center;justify-content:center}
   .stats-grid{grid-template-columns:1fr 1fr}
   .stat-cell{padding:20px 0;border-right:none;border-bottom:1px solid rgba(255,255,255,.07)}
   .three-h-cell{border-right:none;border-bottom:1px solid rgba(255,255,255,.07)}
@@ -406,6 +430,7 @@ body.hovering #cur-dot{transform:translate(-50%,-50%) scale(0)}
       </button>
       <div class="nav-links">
         <a href="#work">Work</a>
+        <a href="#services">Services</a>
         <a href="#process">Approach</a>
         <a href="#pricing">Pricing</a>
         <a href="/contact">Contact</a>
@@ -514,29 +539,100 @@ body.hovering #cur-dot{transform:translate(-50%,-50%) scale(0)}
     <div class="w">
       <div class="proc-header">
         <div class="reveal">
-          <div class="sec-eyebrow">How we work</div>
+          <div class="sec-eyebrow">Project Delivery</div>
           <h2 class="sec-title">Simple process.<br>Serious results.</h2>
         </div>
         <div class="reveal" style="transition-delay:.1s;padding-top:56px">
-          <p style="font-size:15px;color:rgba(255,255,255,.4);line-height:1.75">Four stages. Clear timelines. No surprises. You're in the loop at every step — not handed a finished product and left to figure it out.</p>
+          <p style="font-size:15px;color:rgba(255,255,255,.5);line-height:1.75">Seven disciplined delivery stages. Clear timelines, transparent infrastructure choices, and zero surprises. You stay in the loop at every step.</p>
         </div>
       </div>
       <div class="proc-list">
         <div class="proc-row reveal">
           <div class="proc-num">01</div>
-          <div><div class="proc-title">Talk to us</div><p class="proc-desc">No forms. No decks. A real conversation about your business, your goals, and what success actually looks like for you.</p></div>
+          <div><div class="proc-title">Discovery &amp; Requirements</div><p class="proc-desc">A deep dive into your business, your target customers, and your practical commercial objectives before a single pixel is touched.</p></div>
         </div>
-        <div class="proc-row reveal" style="transition-delay:.08s">
+        <div class="proc-row reveal" style="transition-delay:.06s">
           <div class="proc-num">02</div>
-          <div><div class="proc-title">Pick your scope</div><p class="proc-desc">Starter, Business, or fully custom. Transparent pricing agreed upfront — no hidden fees, no lock-in, no awkward conversations later.</p></div>
+          <div><div class="proc-title">Scope &amp; Transparent Proposal</div><p class="proc-desc">Fixed deliverables, milestone timelines, and itemized infrastructure disclosures. Zero hidden fees, no lock-in, and total pricing clarity upfront.</p></div>
         </div>
-        <div class="proc-row reveal" style="transition-delay:.16s">
+        <div class="proc-row reveal" style="transition-delay:.12s">
           <div class="proc-num">03</div>
-          <div><div class="proc-title">We build fast</div><p class="proc-desc">We move with purpose. You get regular updates, not radio silence. And revisions are part of the deal — not an upsell.</p></div>
+          <div><div class="proc-title">Design &amp; Fast Development</div><p class="proc-desc">We engineer custom responsive layouts, clean typography, conversion paths, and mobile ergonomics with regular sprint updates.</p></div>
+        </div>
+        <div class="proc-row reveal" style="transition-delay:.18s">
+          <div class="proc-num">04</div>
+          <div><div class="proc-title">Client Review &amp; Revisions</div><p class="proc-desc">Structured revision rounds to polish messaging, visual hierarchy, and media assets. Revisions are an integral part of the process, not an upsell.</p></div>
         </div>
         <div class="proc-row reveal" style="transition-delay:.24s">
-          <div class="proc-num">04</div>
-          <div><div class="proc-title">Launch and grow</div><p class="proc-desc">You go live with everything handed over cleanly. We stay on call for 30 days — and beyond that, we're still just a message away.</p></div>
+          <div class="proc-num">05</div>
+          <div><div class="proc-title">Deployment &amp; Domain Setup</div><p class="proc-desc">We configure your custom domain through your own GoDaddy account (client ownership) and deploy your website to suitable edge infrastructure.</p></div>
+        </div>
+        <div class="proc-row reveal" style="transition-delay:.30s">
+          <div class="proc-num">06</div>
+          <div><div class="proc-title">Final Testing &amp; Handover</div><p class="proc-desc">Comprehensive cross-device testing, SSL verification, speed optimization, and 30 days of priority support for Business tier clients.</p></div>
+        </div>
+        <div class="proc-row reveal" style="transition-delay:.36s">
+          <div class="proc-num">07</div>
+          <div><div class="proc-title">Launch &amp; Optional Care</div><p class="proc-desc">Three months of complimentary maintenance included post-launch. Continued support is available via our optional ₹499/mo Care Plan with zero auto-billing.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services-sec" id="services">
+    <div class="w">
+      <div class="proc-header">
+        <div class="reveal">
+          <div class="sec-eyebrow">Services</div>
+          <h2 class="sec-title">What we build.<br>How we build it.</h2>
+        </div>
+        <div class="reveal" style="transition-delay:.1s;padding-top:56px">
+          <p style="font-size:15px;color:rgba(255,255,255,.5);line-height:1.75">From high-converting business websites to database-powered web applications. Every project is engineered around clean code, accessible design, and transparent infrastructure.</p>
+        </div>
+      </div>
+
+      <div class="services-grid reveal">
+        <div class="service-card">
+          <div class="service-num">01 // BROCHURE &amp; CONVERSION</div>
+          <h3 class="service-title">Business Websites</h3>
+          <p class="service-desc">Designed for salons, cafes, restaurants, gyms, healthcare clinics, coaching institutes, and local service professionals looking to turn visitors into paying clients.</p>
+          <ul class="service-feats">
+            <li>Mobile-responsive custom layout</li>
+            <li>Direct WhatsApp inquiry integration</li>
+            <li>Service catalogues &amp; visual galleries</li>
+            <li>Google Maps &amp; local SEO foundations</li>
+            <li>Included static edge hosting for eligible websites</li>
+          </ul>
+          <div class="service-badge">Included Static Hosting · Client GoDaddy Domain</div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">02 // WORKFLOWS &amp; PORTALS</div>
+          <h3 class="service-title">Dynamic Websites</h3>
+          <p class="service-desc">Built for businesses requiring interactive workflows, content management, user logins, appointment reservation engines, or custom admin dashboards.</p>
+          <ul class="service-feats">
+            <li>Interactive booking &amp; availability systems</li>
+            <li>Headless CMS &amp; dynamic blog publishing</li>
+            <li>Secure user authentication &amp; client portals</li>
+            <li>Role-based administrative dashboards</li>
+            <li>Serverless compute &amp; database integration</li>
+          </ul>
+          <div class="service-badge">Separately Scoped Server Infrastructure</div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">03 // BESPOKE PLATFORMS</div>
+          <h3 class="service-title">Custom Web Applications</h3>
+          <p class="service-desc">Engineered for startups and established enterprises needing tailored business software, SaaS tools, automation pipelines, and custom customer platforms.</p>
+          <ul class="service-feats">
+            <li>Custom SaaS platforms &amp; business tools</li>
+            <li>Complex database architectures &amp; APIs</li>
+            <li>Third-party platform &amp; payment integrations</li>
+            <li>Automated business operations &amp; webhooks</li>
+            <li>Transparent, itemized infrastructure estimates</li>
+          </ul>
+          <div class="service-badge">Project-Specific Development &amp; Cloud Estimate</div>
         </div>
       </div>
     </div>
@@ -630,7 +726,7 @@ body.hovering #cur-dot{transform:translate(-50%,-50%) scale(0)}
           <div class="white">It should build trust.</div>
         </div>
         <div class="stmt-bottom">
-          <p class="stmt-desc">We don't just build websites. We create digital assets engineered to drive action and turn visitors into clients.</p>
+          <p class="stmt-desc">From professional business websites to custom digital applications, Veloiz builds digital experiences around your business needs, with transparent pricing and clearly defined delivery.</p>
           <button class="btn-pill" onclick="window.location.href='contact.html'"><span>start a project →</span></button>
         </div>
       </div>
@@ -795,59 +891,84 @@ body.hovering #cur-dot{transform:translate(-50%,-50%) scale(0)}
       <div class="pricing-header reveal">
         <div class="sec-eyebrow">Pricing</div>
         <h2 class="sec-title">Transparent pricing.<br>Zero surprises.</h2>
-        <p class="pricing-sub">No retainers. No lock-in. Pick the scope that fits right now — and scale when your business demands it.</p>
+        <p class="pricing-sub">No retainers. No lock-in. Pick the scope that fits right now — and scale when your business demands it. Clean deliverables, complete ownership from day one, and dependable post-launch support.</p>
       </div>
       <div class="pricing-grid reveal">
         <div class="p-card">
           <div class="p-name">Starter</div>
           <div class="p-price">₹4,999</div>
-          <div class="p-period">one-time · 3–7 business days</div>
+          <div class="p-period">one-time project fee · 3–7 business days</div>
           <ul class="p-feats">
             <li>Single-page premium website</li>
-            <li>Premium custom design</li>
-            <li>Mobile responsive</li>
-            <li>WhatsApp integration</li>
-            <li>Contact form & Google Maps</li>
-            <li>Basic SEO + SSL security</li>
-            <li>Domain registration (1 year)</li>
-            <li>1 revision round</li>
-            <li>3 months free maintenance</li>
+            <li>Premium custom UI/UX design</li>
+            <li>Mobile-responsive layout</li>
+            <li>WhatsApp direct integration</li>
+            <li>Standard contact enquiry form</li>
+            <li>Google Maps integration or location section</li>
+            <li>Basic SEO setup &amp; SSL configuration</li>
+            <li>First-year eligible non-.com domain included*</li>
+            <li>1 structured revision round</li>
+            <li>3 months complimentary maintenance</li>
+            <li>Eligible static website hosting included</li>
           </ul>
-          <button class="p-btn" onclick="window.location.href='contact.html'"><span>book a free call</span></button>
+          <div class="p-note">*Includes 1 year registration for eligible standard non-.com domain (e.g. .in, .co.in) up to ₹1,000 cap inc. tax via client GoDaddy account with invoice credit. .com and premium domains excluded. Domain renewals are client-paid.</div>
+          <button class="p-btn" onclick="window.location.href='/contact'"><span>book starter →</span></button>
         </div>
         <div class="p-card feat">
+          <div class="p-badge">Most Popular</div>
           <div class="p-name">Business</div>
           <div class="p-price">₹9,999</div>
-          <div class="p-period">one-time · 7–15 business days</div>
+          <div class="p-period">one-time project fee · 7–15 business days</div>
           <ul class="p-feats">
-            <li>Everything in Starter</li>
-            <li>Multi-page custom structure</li>
-            <li>Premium UI/UX design</li>
-            <li>Gallery & testimonials sections</li>
-            <li>Competitor research</li>
-            <li>Conversion-focused design</li>
-            <li>Enhanced SEO structure</li>
-            <li>2 revision rounds</li>
-            <li>30 days priority support</li>
-            <li>3 months free maintenance</li>
+            <li>Everything in Starter, plus:</li>
+            <li>Multi-page custom website structure</li>
+            <li>Premium UI/UX design &amp; strategic architecture</li>
+            <li>Dedicated gallery &amp; testimonials sections</li>
+            <li>Competitor research &amp; audience analysis</li>
+            <li>Conversion-focused design &amp; clear CTA hierarchy</li>
+            <li>Enhanced technical SEO structure</li>
+            <li>2 structured revision rounds</li>
+            <li>30 days of priority post-launch support</li>
+            <li>3 months complimentary maintenance</li>
+            <li>Eligible static website hosting included</li>
           </ul>
-          <button class="p-btn" onclick="window.location.href='contact.html'"><span>book a free call</span></button>
+          <div class="p-note">*Includes 1 year registration for eligible standard non-.com domain up to ₹1,000 cap inc. tax via client GoDaddy account with invoice credit. .com and premium domains excluded. Domain renewals are client-paid.</div>
+          <button class="p-btn" onclick="window.location.href='/contact'"><span>book business →</span></button>
         </div>
         <div class="p-card">
-          <div class="p-name">Custom</div>
+          <div class="p-name">Custom Web App</div>
           <div class="p-price">₹19,999+</div>
-          <div class="p-period">scoped per project · 15–30+ days</div>
+          <div class="p-period">project-based quotation · 15–30+ business days</div>
           <ul class="p-feats">
-            <li>Everything in Business</li>
-            <li>Booking systems & blogs</li>
-            <li>CMS integration</li>
-            <li>User accounts & dashboards</li>
-            <li>Advanced custom functionality</li>
+            <li>Advanced custom website or web application</li>
+            <li>Bespoke UI/UX design &amp; specialized architecture</li>
+            <li>Booking systems, client portals or blogs</li>
+            <li>Headless CMS integration or admin dashboards</li>
+            <li>Custom database schema &amp; user authentication</li>
+            <li>Third-party API integrations &amp; custom workflows</li>
+            <li>Tailored technical scoping &amp; comprehensive proposal</li>
           </ul>
-          <button class="p-btn" onclick="window.location.href='contact.html'"><span>book a free call</span></button>
+          <div class="p-note">Note: ₹19,999+ is a starting development fee. Server compute, databases, external APIs, and dynamic infrastructure are estimated, disclosed, and quoted separately based on project requirements.</div>
+          <button class="p-btn" onclick="window.location.href='/contact'"><span>request custom quote →</span></button>
         </div>
       </div>
-      <div class="addons">Add-ons: Extra page ₹999/pg &nbsp;·&nbsp; Google Business Profile setup ₹799 &nbsp;·&nbsp; Extra revision round ₹499 &nbsp;·&nbsp; Care plan ₹499/mo after 3 free months</div>
+
+      <!-- ADVANCED ARCHITECTURE NOTICE -->
+      <div class="pricing-adv reveal">
+        <div class="p-adv-inner">
+          <div>
+            <div class="p-adv-badge">Architecture &amp; Infrastructure Notice</div>
+            <h3 class="p-adv-title">Need something more advanced?</h3>
+            <p class="p-adv-desc">Static brochure websites include eligible enterprise edge hosting on platforms like Cloudflare Pages. For custom dynamic applications requiring server-side compute, databases, authentication, or paid external APIs, recurring hosting and third-party fees are estimated and approved separately.</p>
+          </div>
+          <div class="p-adv-actions">
+            <a href="/hosting-domain-policy" class="btn-pill" style="text-decoration:none"><span>Hosting &amp; Domain Policy →</span></a>
+            <a href="/contact" class="btn-txt" style="text-decoration:none">Request Scoped Proposal</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="addons">Add-ons: Additional page: ₹999/page &nbsp;·&nbsp; Google Business Profile setup: ₹799 &nbsp;·&nbsp; Additional revision round: ₹499 &nbsp;·&nbsp; Care Plan: ₹499/month (after 3 complimentary months)</div>
     </div>
   </section>
 
@@ -858,25 +979,57 @@ body.hovering #cur-dot{transform:translate(-50%,-50%) scale(0)}
         <div class="reveal">
           <div class="sec-eyebrow">FAQ</div>
           <h2 class="sec-title">Good questions.<br>Straight answers.</h2>
-          <p class="faq-hint">Something we haven't covered? Book a call — no pitch, no pressure.</p>
-          <button class="btn-pill" style="margin-top:28px" onclick="window.location.href='contact.html'"><span>let's talk →</span></button>
+          <p class="faq-hint">Clear answers to how we work, what is included, domain ownership, hosting, and billing.</p>
+          <button class="btn-pill" style="margin-top:28px" onclick="window.location.href='/contact'"><span>let's talk →</span></button>
         </div>
         <div class="faq-list reveal" style="transition-delay:.1s">
           <div class="faq-item open">
-            <button class="faq-q" onclick="toggleFaq(this)">Do you only build new websites?<span class="faq-plus">+</span></button>
-            <div class="faq-a">Not at all. We do new builds and redesigns in equal measure. If your existing site isn't working hard enough for your business, we'll fix that.</div>
+            <button class="faq-q" onclick="toggleFaq(this)">What is included in the Starter Website package?<span class="faq-plus">+</span></button>
+            <div class="faq-a">The Starter Website (₹4,999) includes a single-page premium website, custom responsive design, WhatsApp integration, contact form, Google Maps integration, basic SEO, SSL security, one year of an eligible standard non-.com domain registration (up to ₹1,000 cap including tax, purchased via your GoDaddy account and credited against your package fee), one revision round, 3 months of complimentary maintenance, and eligible static website hosting.</div>
           </div>
           <div class="faq-item">
-            <button class="faq-q" onclick="toggleFaq(this)">How soon can we get started?<span class="faq-plus">+</span></button>
-            <div class="faq-a">Within 48–72 hours of your advance and brief. Starter projects often kick off the same week. We move quickly because your time matters too.</div>
+            <button class="faq-q" onclick="toggleFaq(this)">What is included in the Business Website package?<span class="faq-plus">+</span></button>
+            <div class="faq-a">The Business Website (₹9,999) includes everything in Starter plus a multi-page custom structure, premium UI/UX design, gallery and testimonials sections, competitor research, conversion-focused design, enhanced SEO, two revision rounds, 30 days of priority support, 3 months of complimentary maintenance, and eligible static website hosting.</div>
           </div>
           <div class="faq-item">
-            <button class="faq-q" onclick="toggleFaq(this)">What's included in each package?<span class="faq-plus">+</span></button>
-            <div class="faq-a">Every package covers design, development, mobile optimisation, SEO basics, and 30 days of post-launch support. Higher tiers add more pages, custom features, and closer collaboration.</div>
+            <button class="faq-q" onclick="toggleFaq(this)">What does the Custom Website / Web Application package cover?<span class="faq-plus">+</span></button>
+            <div class="faq-a">Starting at ₹19,999, Custom projects cover complex architectures such as custom booking flows, headless CMS, user authentication, customer portals, dashboards, databases, and third-party integrations. Each custom project is technically scoped and quoted individually. Note that this starting price is for custom design and development; dynamic hosting, server compute, databases, and third-party service subscriptions are quoted separately.</div>
           </div>
           <div class="faq-item">
-            <button class="faq-q" onclick="toggleFaq(this)">How does payment work?<span class="faq-plus">+</span></button>
-            <div class="faq-a">50% to start, 50% on delivery. Everything agreed in writing before a single pixel is touched. No hidden charges. No awkward surprises at the end.</div>
+            <button class="faq-q" onclick="toggleFaq(this)">Is domain registration really included in the packages?<span class="faq-plus">+</span></button>
+            <div class="faq-a">Yes, regular Starter and Business packages include one year of registration for one eligible standard non-.com domain (such as .in or .co.in) up to ₹1,000 including applicable tax. To guarantee that you retain 100% legal ownership, you register the domain directly in your own GoDaddy account with our guidance, and the actual purchase price (up to ₹1,000) is deducted as a credit from your Veloiz Studios project invoice so you never pay twice.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">Can I get a .com domain with my package?<span class="faq-plus">+</span></button>
+            <div class="faq-a">.com domains are excluded from the included domain allowance due to varying international exchange rates and promotional pricing. You can still purchase a .com domain directly through your own GoDaddy account with our setup guidance, and you simply pay the registrar's actual retail rate directly.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">Who owns my domain name?<span class="faq-plus">+</span></button>
+            <div class="faq-a">You do, 100%. We never register client domains under agency accounts. Your domain is purchased directly through your own GoDaddy account with your billing details, email, and credentials. You retain complete administrative control, DNS management, and renewal authority at all times.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">What happens when my domain is up for renewal?<span class="faq-plus">+</span></button>
+            <div class="faq-a">Domain registration is included for the first year only. Subsequent renewals are paid directly by you to the registrar (e.g., GoDaddy) at their standard renewal rates. We provide advance reminders and technical assistance if needed, but ownership and renewal choices remain entirely in your control.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">Is website hosting included?<span class="faq-plus">+</span></button>
+            <div class="faq-a">Yes, for technically eligible static and brochure websites, reliable high-performance static hosting on enterprise edge infrastructure (such as Cloudflare Pages) is included without recurring Veloiz hosting fees. For dynamic custom web applications that require databases, server-side code, or third-party cloud services, recurring hosting and compute costs are scoped and approved separately.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">What does the 3-month complimentary maintenance cover?<span class="faq-plus">+</span></button>
+            <div class="faq-a">Every package includes 3 months of complimentary post-launch maintenance covering minor text updates, photo replacements, security monitoring, link health checks, and platform stability. It does not cover major redesigns or new functional scope.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">What happens after the 3 months of complimentary maintenance?<span class="faq-plus">+</span></button>
+            <div class="faq-a">After 3 months, you can continue with our optional monthly Care Plan for ₹499/month (billed monthly or annually). There is zero lock-in and no automatic enrolment. If you decide not to continue with the Care Plan, your website and static hosting continue running normally without interruption.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">How do website revisions work?<span class="faq-plus">+</span></button>
+            <div class="faq-a">Starter includes one structured revision round; Business includes two structured revision rounds. A revision round consists of a consolidated list of design, layout, typography, or content adjustments requested after the initial review milestone. Additional revision rounds are available at ₹499 per round.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">How does project billing and payment work?<span class="faq-plus">+</span></button>
+            <div class="faq-a">Standard projects require a 50% advance project deposit before work begins, with the remaining 50% balance payable upon final staging approval before production launch or domain handover. If you purchased an eligible domain through your own GoDaddy account under an included package, your domain credit (up to ₹1,000) is deducted from your final agency balance. Payments are accepted via UPI, IMPS, NEFT, and bank transfer.</div>
           </div>
         </div>
       </div>
@@ -899,10 +1052,27 @@ body.hovering #cur-dot{transform:translate(-50%,-50%) scale(0)}
   <!-- FOOTER -->
   <footer class="footer">
     <div class="w">
-      <div class="footer-top">
+      <div class="footer-top" style="grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px">
         <div>
           <div class="f-brand-name">Veloiz Studios</div>
-          <p class="f-tagline">We build websites that mean business. Sharp design, real results.</p>
+          <p class="f-tagline">We build websites that mean business. Sharp design, transparent pricing, and real commercial outcomes.</p>
+        </div>
+        <div>
+          <div class="f-col-label">Services</div>
+          <div class="f-links">
+            <a href="#services">Business Websites</a>
+            <a href="#services">Dynamic Websites</a>
+            <a href="#services">Custom Web Apps</a>
+            <a href="/november">November Offer</a>
+          </div>
+        </div>
+        <div>
+          <div class="f-col-label">Policies &amp; Legal</div>
+          <div class="f-links">
+            <a href="/hosting-domain-policy">Hosting &amp; Domain Policy</a>
+            <a href="/terms">Terms of Service</a>
+            <a href="/privacy">Privacy Policy</a>
+          </div>
         </div>
         <div>
           <div class="f-col-label">Contact</div>
@@ -916,8 +1086,9 @@ body.hovering #cur-dot{transform:translate(-50%,-50%) scale(0)}
       <div class="footer-bottom">
         <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
           <span class="f-copy">© 2026 Veloiz Studios. All rights reserved.</span>
+          <a href="/hosting-domain-policy" style="font-size:12px;color:rgba(255,255,255,.3);text-decoration:none">Hosting &amp; Domains</a>
           <a href="/privacy" style="font-size:12px;color:rgba(255,255,255,.3);text-decoration:none">Privacy Policy</a>
-          <a href="/terms" style="font-size:12px;color:rgba(255,255,255,.3);text-decoration:none">Terms & Conditions</a>
+          <a href="/terms" style="font-size:12px;color:rgba(255,255,255,.3);text-decoration:none">Terms &amp; Conditions</a>
         </div>
         <div class="f-social">
           <a href="https://www.instagram.com/veloizstudios/" target="_blank">Instagram</a>

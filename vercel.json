@@ -11,6 +11,54 @@
       "destination": "/november.html"
     },
     {
+      "source": "/hosting-domain-policy",
+      "destination": "/hosting-domain-policy.html"
+    },
+    {
+      "source": "/hosting-domain-policy/",
+      "destination": "/hosting-domain-policy.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms.html"
+    },
+    {
+      "source": "/terms/",
+      "destination": "/terms.html"
+    },
+    {
+      "source": "/terms-of-service",
+      "destination": "/terms-of-service.html"
+    },
+    {
+      "source": "/terms-of-service/",
+      "destination": "/terms-of-service.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy-policy.html"
+    },
+    {
+      "source": "/privacy-policy/",
+      "destination": "/privacy-policy.html"
+    },
+    {
+      "source": "/projects",
+      "destination": "/projects.html"
+    },
+    {
+      "source": "/projects/",
+      "destination": "/projects.html"
+    },
+    {
       "source": "/bella-beauty-studio",
       "destination": "/bella-beauty-studio.html"
     },

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <title>Hosting, Domain & Care Policy — Veloiz Studios</title>
+  <meta name="description" content="Official commercial policies for static website hosting, domain registration allowance, client GoDaddy ownership, and the monthly Care Plan at Veloiz Studios.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://veloizstudios.in/hosting-domain-policy">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#000;color:#fff;font-family:'Inter',sans-serif;font-size:15px;line-height:1.7;overflow-x:hidden}
+.w{max-width:1060px;margin:0 auto;padding:0 40px}
+#cur-dot{position:fixed;width:7px;height:7px;background:#fff;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:difference}
+#cur-ring{position:fixed;width:30px;height:30px;border:1px solid rgba(255,255,255,.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .25s,height .25s,background .25s;mix-blend-mode:difference}
+body.hovering #cur-ring{width:44px;height:44px;background:rgba(255,255,255,.06)}
+body.hovering #cur-dot{transform:translate(-50%,-50%) scale(0)}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:500;border-bottom:1px solid transparent;transition:background .4s,border-color .4s}
+.nav.scrolled{background:rgba(0,0,0,.82);backdrop-filter:blur(14px);border-bottom-color:rgba(255,255,255,.07)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-logo{font-size:14px;font-weight:600;letter-spacing:.04em;color:#fff;text-decoration:none;transition:letter-spacing .3s}
+.nav-logo:hover{letter-spacing:.1em}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{color:rgba(255,255,255,.45);font-size:13px;text-decoration:none;transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:#fff}
+.nav-cta{border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.75);padding:8px 18px;font-size:12px;border-radius:100px;transition:all .2s;text-decoration:none}
+.nav-cta:hover{border-color:rgba(255,255,255,.6);color:#fff}
+
+/* HERO */
+.page-hero{padding:140px 0 72px;border-bottom:1px solid rgba(255,255,255,.07)}
+.page-tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.1);padding:5px 14px;border-radius:100px;font-size:12px;color:rgba(255,255,255,.5);margin-bottom:32px;background:rgba(255,255,255,.04)}
+.tag-dot{width:6px;height:6px;background:#4ade80;border-radius:50%;display:inline-block}
+.page-title{font-size:clamp(38px,5.5vw,72px);font-weight:600;line-height:1.05;letter-spacing:-.04em;margin-bottom:20px}
+.page-title .dim{color:rgba(255,255,255,.3)}
+.page-sub{font-size:16px;color:rgba(255,255,255,.45);max-width:580px;line-height:1.75}
+
+/* CONTENT LAYOUT */
+.policy-sec{padding:80px 0 120px}
+.policy-grid{display:grid;grid-template-columns:260px 1fr;gap:60px;align-items:start}
+.policy-nav{position:sticky;top:100px;display:flex;flex-direction:column;gap:12px}
+.policy-nav-title{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:8px}
+.policy-nav a{font-size:13px;color:rgba(255,255,255,.5);text-decoration:none;transition:color .2s;padding:6px 0;display:block}
+.policy-nav a:hover{color:#fff}
+
+/* POLICY BLOCKS */
+.policy-content{max-width:740px}
+.policy-block{margin-bottom:80px;scroll-margin-top:100px}
+.policy-block:last-child{margin-bottom:0}
+.policy-header{margin-bottom:28px;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.08)}
+.policy-num{font-size:11px;font-family:monospace;letter-spacing:.2em;color:rgba(255,255,255,.3);margin-bottom:8px}
+.policy-h2{font-size:clamp(24px,3vw,34px);font-weight:600;letter-spacing:-.03em;color:#fff}
+.policy-p{color:rgba(255,255,255,.65);margin-bottom:18px;font-size:15px;line-height:1.8}
+.policy-p strong{color:#fff}
+.policy-callout{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.025);padding:24px 28px;border-radius:4px;margin:24px 0}
+.policy-callout-title{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:8px;font-weight:600}
+.policy-callout p{color:rgba(255,255,255,.75);font-size:14px;line-height:1.75;margin:0}
+
+/* LISTS & TABLES */
+.policy-list{list-style:none;display:flex;flex-direction:column;gap:12px;margin:20px 0 28px}
+.policy-list li{font-size:14px;color:rgba(255,255,255,.65);display:flex;gap:12px;line-height:1.7}
+.policy-list li::before{content:'—';color:rgba(255,255,255,.25);flex-shrink:0}
+.policy-list li strong{color:#fff}
+
+.policy-table-wrap{overflow-x:auto;margin:28px 0;border:1px solid rgba(255,255,255,.08)}
+.policy-table{width:100%;border-collapse:collapse;font-size:13px;text-align:left}
+.policy-table th{background:rgba(255,255,255,.04);color:rgba(255,255,255,.45);font-size:11px;letter-spacing:.15em;text-transform:uppercase;padding:14px 18px;border-bottom:1px solid rgba(255,255,255,.08)}
+.policy-table td{padding:14px 18px;border-bottom:1px solid rgba(255,255,255,.05);color:rgba(255,255,255,.7)}
+.policy-table tr:last-child td{border-bottom:none}
+.policy-table td.strong{color:#fff;font-weight:600}
+
+/* BUTTONS */
+.btn-pill{border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.75);padding:10px 22px;font-size:13px;border-radius:100px;cursor:pointer;transition:all .2s;background:transparent;font-family:inherit;position:relative;overflow:hidden;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn-pill:hover{border-color:#fff;color:#000;background:#fff}
+
+/* FOOTER */
+.footer{padding:64px 0 40px;border-top:1px solid rgba(255,255,255,.07)}
+.footer-top{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;margin-bottom:56px}
+.f-brand-name{font-size:14px;font-weight:600;letter-spacing:.04em;margin-bottom:10px}
+.f-tagline{font-size:13px;color:rgba(255,255,255,.3);line-height:1.7;max-width:260px}
+.f-col-label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.2);margin-bottom:18px}
+.f-links{display:flex;flex-direction:column;gap:10px}
+.f-links a{font-size:13px;color:rgba(255,255,255,.35);text-decoration:none;transition:color .2s}
+.f-links a:hover{color:#fff}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:28px;border-top:1px solid rgba(255,255,255,.05)}
+.f-copy{font-size:12px;color:rgba(255,255,255,.2)}
+.f-social{display:flex;gap:20px;align-items:center}
+.f-social a{font-size:12px;color:rgba(255,255,255,.3);text-decoration:none;transition:color .2s}
+.f-social a:hover{color:#fff}
+
+.menu-btn{display:none;background:none;border:none;color:#fff;cursor:pointer;padding:8px}
+.menu-btn svg{width:24px;height:24px}
+
+@media(max-width:850px){
+  .w{padding:0 20px}
+  .policy-grid{grid-template-columns:1fr;gap:40px}
+  .policy-nav{display:none}
+  .footer-top,.footer-bottom{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;align-items:flex-start;gap:20px}
+  .menu-btn{display:block}
+  .nav-links{position:absolute;top:60px;left:0;right:0;background:rgba(0,0,0,0.95);backdrop-filter:blur(10px);flex-direction:column;padding:32px 20px;border-bottom:1px solid rgba(255,255,255,.07);gap:24px;display:none}
+  .nav.mobile-open .nav-links{display:flex}
+  .nav.mobile-open{background:rgba(0,0,0,0.95)}
+}
+</style>
+</head>
+<body>
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+
+<nav class="nav" id="nav">
+  <div class="w"><div class="nav-inner">
+    <a href="/" class="nav-logo">Veloiz Studios</a>
+    <button class="menu-btn" id="menu-btn" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <div class="nav-links">
+      <a href="/#work">Work</a>
+      <a href="/#process">Approach</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/november">Nov Offer</a>
+      <a href="/contact">Contact</a>
+      <a href="/contact" class="nav-cta">Book A Free Call</a>
+    </div>
+  </div></div>
+</nav>
+
+<section class="page-hero">
+  <div class="w">
+    <div class="page-tag"><span class="tag-dot"></span>Transparency First · Operational Policies</div>
+    <h1 class="page-title">Hosting, Domain &amp;<br><span class="dim">Care Policy.</span></h1>
+    <p class="page-sub">Clear, documented standards governing static hosting inclusions, custom domain registration allowances, client GoDaddy ownership, and post-launch website maintenance.</p>
+  </div>
+</section>
+
+<section class="policy-sec">
+  <div class="w">
+    <div class="policy-grid">
+      
+      <!-- SIDEBAR NAV -->
+      <aside class="policy-nav">
+        <div class="policy-nav-title">Policy Sections</div>
+        <a href="#section-hosting">A. Static &amp; Dynamic Hosting</a>
+        <a href="#section-domain">B. Domain Policy &amp; Allowance</a>
+        <a href="#section-godaddy">C. GoDaddy Client Purchase</a>
+        <a href="#section-care">D. Maintenance &amp; Care Plan</a>
+        <a href="#section-accounting">E. Cost Accounting Examples</a>
+        <div style="margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.08)">
+          <a href="/contact" class="btn-pill" style="font-size:12px;padding:8px 16px;">Have questions? Talk to us →</a>
+        </div>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <main class="policy-content">
+
+        <!-- SECTION A: HOSTING -->
+        <article class="policy-block" id="section-hosting">
+          <div class="policy-header">
+            <div class="policy-num">SECTION A // HOSTING ARCHITECTURE</div>
+            <h2 class="policy-h2">Static Website Hosting &amp; Server Infrastructure</h2>
+          </div>
+          
+          <p class="policy-p">Veloiz Studios engineers websites around performance, reliability, and cost-efficiency. Our regular <strong>Starter (₹4,999)</strong> and <strong>Business (₹9,999)</strong> website packages include static website hosting and deployment for eligible brochure-style websites.</p>
+
+          <div class="policy-callout">
+            <div class="policy-callout-title">Official Hosting Standard</div>
+            <p>"Starter and Business packages include static website hosting and deployment for eligible brochure-style websites using a suitable free hosting tier, subject to the hosting provider's current usage limits, policies and terms."</p>
+          </div>
+
+          <p class="policy-p"><strong>Eligible website types include:</strong> Salons, cafes, restaurants, gyms, fitness centres, clinic brochure pages, coaching centres, professional service providers, local trades, portfolio websites, and static product presentations.</p>
+
+          <p class="policy-p"><strong>Included hosting services:</strong></p>
+          <ul class="policy-list">
+            <li><strong>Global Content Delivery:</strong> Static website hosting deployed across enterprise-grade global edge networks (e.g. Cloudflare Pages).</li>
+            <li><strong>SSL / HTTPS Security:</strong> Automated SSL certificate provisioning for encrypted, trustworthy browsing.</li>
+            <li><strong>Build &amp; Deployment Pipeline:</strong> Automated build configuration, deployment verification, and zero-downtime rollouts.</li>
+            <li><strong>Custom Domain Connection:</strong> Complete DNS setup assistance connecting your registered domain to the hosting platform.</li>
+          </ul>
+
+          <p class="policy-p"><strong>Important hosting limitations &amp; disclaimers:</strong></p>
+          <ul class="policy-list">
+            <li><strong>Provider dependency:</strong> Included static hosting relies upon the selected provider’s free-tier usage thresholds, terms of service, and infrastructure availability. We do not promise permanent free hosting forever if upstream provider policies change.</li>
+            <li><strong>Uptime SLA:</strong> Free-tier hosting plans do not carry a financially backed uptime Service Level Agreement (SLA).</li>
+            <li><strong>Paid tier threshold:</strong> If a client's website experiences traffic volume, bandwidth, or usage that exceeds the free hosting plan limits, Veloiz Studios will document the need and obtain written client approval before any paid hosting tier is activated. Clients are never enrolled into paid hosting without prior approval.</li>
+          </ul>
+
+          <div class="policy-callout">
+            <div class="policy-callout-title">Dynamic Websites &amp; Server-Side Infrastructure</div>
+            <p>"Dynamic websites and web applications requiring server-side execution, databases, authentication, advanced booking functionality or additional infrastructure are separately scoped. Hosting, database and third-party service costs are disclosed in the project proposal and require client approval."</p>
+          </div>
+
+          <p class="policy-p">For custom applications (appointment booking portals, user accounts, admin dashboards, databases, or SaaS software), infrastructure—such as Cloudflare Workers, serverless compute, managed databases, storage buckets, or transactional email—is technically estimated in the project proposal and approved separately by the client.</p>
+
+          <p class="policy-p"><strong>Separation from maintenance:</strong> Declining the optional monthly Care Plan after the three-month complimentary period does <em>not</em> terminate or suspend your eligible static website hosting. Hosting and maintenance are distinct services.</p>
+        </article>
+
+        <!-- SECTION B: DOMAIN POLICY -->
+        <article class="policy-block" id="section-domain">
+          <div class="policy-header">
+            <div class="policy-num">SECTION B // DOMAIN POLICY</div>
+            <h2 class="policy-h2">Custom Domain Registration &amp; ₹1,000 Allowance</h2>
+          </div>
+
+          <p class="policy-p">Veloiz Studios believes that your domain is your business identity and must always remain your property. Our regular <strong>Starter (₹4,999)</strong> and <strong>Business (₹9,999)</strong> packages include first-year registration for one standard eligible non-.com domain.</p>
+
+          <div class="policy-table-wrap">
+            <table class="policy-table">
+              <thead>
+                <tr>
+                  <th>Policy Parameter</th>
+                  <th>Standard Specification</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="strong">Included Domain Term</td>
+                  <td>First 1 Year (12 Months)</td>
+                </tr>
+                <tr>
+                  <td class="strong">Domain Allowance Cap</td>
+                  <td>₹1,000 (Inclusive of applicable taxes &amp; fees)</td>
+                </tr>
+                <tr>
+                  <td class="strong">Eligible Domain Extensions</td>
+                  <td>Standard .in, .co.in, and approved regional extensions</td>
+                </tr>
+                <tr>
+                  <td class="strong">.com Domain Status</td>
+                  <td><strong>Excluded</strong> from included allowance (Client pays registrar price)</td>
+                </tr>
+                <tr>
+                  <td class="strong">Premium &amp; Auction Domains</td>
+                  <td><strong>Excluded</strong> (Special registrar rates are not covered)</td>
+                </tr>
+                <tr>
+                  <td class="strong">Domain Ownership</td>
+                  <td><strong>100% Client-Owned</strong> via client's own registrar account</td>
+                </tr>
+                <tr>
+                  <td class="strong">Renewal Responsibility</td>
+                  <td>Client-paid directly to registrar from Year 2 onward</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="policy-p"><strong>Why is .com excluded from the included allowance?</strong> The market registration price for .com domains fluctuates significantly based on foreign exchange rates, registry wholesale pricing, and registrar markup. To keep our package pricing transparent, predictable, and fair, .com domains are not included in the default ₹1,000 allowance. Clients requiring a .com domain simply purchase it directly at current registrar prices without markup from Veloiz Studios.</p>
+
+          <p class="policy-p"><strong>Year 2 &amp; Beyond:</strong> Domain renewals are the direct responsibility of the client. Registrars bill renewals directly to the payment method on file in your registrar account. Veloiz Studios does not levy renewal management surcharges and will provide DNS advisory support upon request.</p>
+        </article>
+
+        <!-- SECTION C: GODADDY CLIENT PROCESS -->
+        <article class="policy-block" id="section-godaddy">
+          <div class="policy-header">
+            <div class="policy-num">SECTION C // REGISTRATION WORKFLOW</div>
+            <h2 class="policy-h2">Client-Owned GoDaddy Account Process</h2>
+          </div>
+
+          <p class="policy-p">Many agencies register client domains under their own agency master accounts, creating client lock-in and transfer friction. <strong>Veloiz Studios operates on a strict client-ownership model:</strong> we guide domain registration through the client’s own GoDaddy account.</p>
+
+          <p class="policy-p"><strong>The 8-step domain onboarding procedure:</strong></p>
+          <ul class="policy-list">
+            <li><strong>Step 1 — Account Creation:</strong> The client creates or logs into their own GoDaddy account using their own corporate email and phone number.</li>
+            <li><strong>Step 2 — Availability Check:</strong> Veloiz Studios researches and verifies the availability of the client's preferred business domain name.</li>
+            <li><strong>Step 3 — Price &amp; Promo Review:</strong> Veloiz checks the standard registration fee and verifies if any new-customer promotions apply.</li>
+            <li><strong>Step 4 — Client Direct Checkout:</strong> The client reviews the shopping cart on GoDaddy and completes checkout directly using their own payment method.</li>
+            <li><strong>Step 5 — Strict Security Guarantee:</strong> Veloiz Studios <em>never</em> asks for your GoDaddy account password, SMS OTP, credit card, or UPI credentials.</li>
+            <li><strong>Step 6 — DNS Configuration:</strong> Veloiz provides precise DNS record values (CNAME, A records, TXT verification) or assists via screen share / GoDaddy Delegate Access to connect your domain to the hosting platform.</li>
+            <li><strong>Step 7 — SSL &amp; Propagation:</strong> We verify worldwide DNS propagation and activate HTTPS encryption.</li>
+            <li><strong>Step 8 — Full Ownership Retained:</strong> You retain complete administrative control, billing ownership, DNS management, and transfer rights at all times.</li>
+          </ul>
+
+          <div class="policy-callout">
+            <div class="policy-callout-title">Important Note on Promotional Discounts</div>
+            <p>New-customer registrar promotions (e.g. discounted first-year rates) are subject to GoDaddy's conditional promotional terms, payment methods, and account verification rules. Veloiz Studios guides you through checking available discounts, but registrar promotions are not guaranteed.</p>
+          </div>
+        </article>
+
+        <!-- SECTION D: COST ACCOUNTING -->
+        <article class="policy-block" id="section-accounting">
+          <div class="policy-header">
+            <div class="policy-num">SECTION D // TRANSPARENT BILLING</div>
+            <h2 class="policy-h2">Domain Allowance Accounting &amp; Invoice Credits</h2>
+          </div>
+
+          <p class="policy-p">Because the eligible domain allowance (up to ₹1,000 including tax) is factored into our published Starter (₹4,999) and Business (₹9,999) package prices, <strong>we enforce a strict credit mechanism so that clients are never charged twice</strong> when checking out directly on GoDaddy.</p>
+
+          <p class="policy-p"><strong>Example 1: Eligible .in domain costs ₹800 on GoDaddy</strong></p>
+          <ul class="policy-list">
+            <li>Starter package development fee: ₹4,999</li>
+            <li>Client pays GoDaddy directly for domain: ₹800</li>
+            <li>Veloiz applies ₹800 allowance credit to outstanding project balance: ₹4,999 − ₹800 = <strong>₹4,199 payable to Veloiz</strong></li>
+            <li><strong>Total client expenditure: exactly ₹4,999</strong> (Zero double charge)</li>
+          </ul>
+
+          <p class="policy-p"><strong>Example 2: Eligible domain checkout price is ₹1,200 on GoDaddy</strong></p>
+          <ul class="policy-list">
+            <li>Starter package development fee: ₹4,999</li>
+            <li>Maximum included domain allowance cap: ₹1,000</li>
+            <li>Client pays GoDaddy directly: ₹1,200</li>
+            <li>Veloiz invoice applies full ₹1,000 allowance credit: ₹4,999 − ₹1,000 = <strong>₹3,999 payable to Veloiz</strong></li>
+            <li>Client bears the ₹200 difference over the allowance cap directly with registrar.</li>
+          </ul>
+
+          <p class="policy-p"><strong>Example 3: Client selects a .com domain (Excluded from allowance)</strong></p>
+          <ul class="policy-list">
+            <li>Client pays GoDaddy directly for the .com registration at current registrar rate.</li>
+            <li>Standard Veloiz package development fee (₹4,999 Starter or ₹9,999 Business) remains fully payable.</li>
+            <li>No domain allowance deduction is applied to the development invoice.</li>
+          </ul>
+        </article>
+
+        <!-- SECTION E: CARE PLAN -->
+        <article class="policy-block" id="section-care">
+          <div class="policy-header">
+            <div class="policy-num">SECTION E // POST-LAUNCH SUPPORT</div>
+            <h2 class="policy-h2">Complimentary Maintenance &amp; Optional Care Plan</h2>
+          </div>
+
+          <p class="policy-p">Every website we build is designed to run seamlessly. To give you peace of mind after launch, Veloiz Studios provides <strong>three months of complimentary maintenance</strong> with every regular Starter and Business website package.</p>
+
+          <div class="policy-callout">
+            <div class="policy-callout-title">The Care Plan Commitment</div>
+            <p>"Every eligible website package includes three months of complimentary maintenance after launch. After this period, clients may choose our optional Care Plan at ₹499 per month for ongoing basic website support. Enrolment is entirely optional; there is no automatic subscription."</p>
+          </div>
+
+          <p class="policy-p"><strong>What the ₹499/month Care Plan includes:</strong></p>
+          <ul class="policy-list">
+            <li><strong>Technical Health Checks:</strong> Routine inspection of website rendering, SSL certificate validity, and link integrity.</li>
+            <li><strong>Availability Monitoring:</strong> Regular checks to ensure your website is reachable and functioning on edge servers.</li>
+            <li><strong>Routine Deployment Assistance:</strong> Support with redeploying code or asset updates to your hosting provider.</li>
+            <li><strong>Minor Text &amp; Image Corrections:</strong> Routine updates to contact details, business hours, menu pricing, or images within a reasonable monthly allowance.</li>
+            <li><strong>Basic Technical Guidance:</strong> Fast assistance over WhatsApp or email for web-related questions.</li>
+          </ul>
+
+          <p class="policy-p"><strong>What the Care Plan does not include:</strong></p>
+          <ul class="policy-list">
+            <li>New website pages or structural redesigns (available as add-ons at ₹999/page).</li>
+            <li>New backend functionality, complex database queries, or third-party API additions.</li>
+            <li>Payment of third-party subscriptions, paid form services, or paid hosting tiers.</li>
+            <li>Unlimited daily content overhauls or graphic design creation from scratch.</li>
+          </ul>
+
+          <p class="policy-p"><strong>No automatic lock-in:</strong> When your three free months conclude, you will receive a notification. You are free to opt into the ₹499/month Care Plan, pause it, or manage updates independently. Declining the Care Plan does not affect your live static hosting.</p>
+        </article>
+
+      </main>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="w">
+    <div class="footer-top">
+      <div>
+        <div class="f-brand-name">Veloiz Studios</div>
+        <p class="f-tagline">We build websites that mean business. Sharp design, real results.</p>
+      </div>
+      <div>
+        <div class="f-col-label">Commercial &amp; Legal</div>
+        <div class="f-links">
+          <a href="/#pricing">Website Packages</a>
+          <a href="/hosting-domain-policy">Hosting, Domain &amp; Care Policy</a>
+          <a href="/terms">Terms of Service</a>
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/contact">Book a Free Call</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
+        <span class="f-copy">&copy; 2026 Veloiz Studios. All rights reserved.</span>
+        <a href="/hosting-domain-policy" style="font-size:12px;color:rgba(255,255,255,.6);text-decoration:none">Hosting &amp; Domain Policy</a>
+        <a href="/terms" style="font-size:12px;color:rgba(255,255,255,.3);text-decoration:none">Terms &amp; Conditions</a>
+        <a href="/privacy" style="font-size:12px;color:rgba(255,255,255,.3);text-decoration:none">Privacy Policy</a>
+      </div>
+      <div class="f-social">
+        <a href="https://www.instagram.com/veloizstudios/" target="_blank">Instagram</a>
+        <a href="https://www.linkedin.com/company/veloiz-studios/" target="_blank">LinkedIn</a>
+        <a href="/" class="f-back">&larr; back to home</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+const dot=document.getElementById('cur-dot'),ring=document.getElementById('cur-ring');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px'});
+(function animR(){
+  if (window.innerWidth >= 768) {
+    rx+=(mx-rx)*.1;ry+=(my-ry)*.1;
+    ring.style.left=rx+'px';ring.style.top=ry+'px';
+  }
+  requestAnimationFrame(animR);
+})();
+document.querySelectorAll('a,button').forEach(el=>{
+  el.addEventListener('mouseenter',()=>document.body.classList.add('hovering'));
+  el.addEventListener('mouseleave',()=>document.body.classList.remove('hovering'));
+});
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('scrolled',scrollY>50));
+
+const menuBtn=document.getElementById('menu-btn');
+if(menuBtn){
+  menuBtn.addEventListener('click',()=>document.getElementById('nav').classList.toggle('mobile-open'));
+  document.querySelectorAll('.nav-links a').forEach(l=>l.addEventListener('click',()=>document.getElementById('nav').classList.remove('mobile-open')));
+}
+</script>
+</body>
+</html>

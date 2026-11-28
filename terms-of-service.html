@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <title>Terms of Service — Veloiz Studios</title>
+  <meta name="description" content="Official Terms of Service for Veloiz Studios. Covers project deliverables, domain allowance, hosting policies, payment schedules, and maintenance terms.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://veloizstudios.in/terms">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#000;color:#fff;font-family:'Inter',sans-serif;font-size:15px;line-height:1.7;overflow-x:hidden}
+.w{max-width:1060px;margin:0 auto;padding:0 40px}
+#cur-dot{position:fixed;width:7px;height:7px;background:#fff;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:difference}
+#cur-ring{position:fixed;width:30px;height:30px;border:1px solid rgba(255,255,255,.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .25s,height .25s,background .25s;mix-blend-mode:difference}
+body.hovering #cur-ring{width:44px;height:44px;background:rgba(255,255,255,.06)}
+body.hovering #cur-dot{transform:translate(-50%,-50%) scale(0)}
+
+.nav{position:fixed;top:0;left:0;right:0;z-index:500;border-bottom:1px solid transparent;transition:background .4s,border-color .4s}
+.nav.scrolled{background:rgba(0,0,0,.82);backdrop-filter:blur(14px);border-bottom-color:rgba(255,255,255,.07)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-logo{font-size:14px;font-weight:600;letter-spacing:.04em;color:#fff;text-decoration:none;transition:letter-spacing .3s}
+.nav-logo:hover{letter-spacing:.1em}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{color:rgba(255,255,255,.45);font-size:13px;text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:#fff}
+.nav-cta{border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.75);padding:8px 18px;font-size:12px;border-radius:100px;transition:all .2s;text-decoration:none}
+.nav-cta:hover{border-color:rgba(255,255,255,.6);color:#fff}
+
+.page-hero{padding:140px 0 72px;border-bottom:1px solid rgba(255,255,255,.07)}
+.page-tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.1);padding:5px 14px;border-radius:100px;font-size:12px;color:rgba(255,255,255,.5);margin-bottom:32px;background:rgba(255,255,255,.04)}
+.tag-dot{width:6px;height:6px;background:#4ade80;border-radius:50%;display:inline-block}
+.page-title{font-size:clamp(38px,5.5vw,72px);font-weight:600;line-height:1.05;letter-spacing:-.04em;margin-bottom:20px}
+.page-sub{font-size:16px;color:rgba(255,255,255,.45);max-width:580px;line-height:1.75}
+
+.legal-content{padding:80px 0 120px;max-width:780px;margin:0 auto}
+.legal-content h2{font-size:22px;font-weight:600;margin:44px 0 16px;letter-spacing:-.02em;color:#fff;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.07)}
+.legal-content p{color:rgba(255,255,255,.65);margin-bottom:16px;font-size:15px;line-height:1.8}
+.legal-content strong{color:#fff}
+.legal-content ul{margin:12px 0 24px 20px;color:rgba(255,255,255,.65)}
+.legal-content li{margin-bottom:10px;line-height:1.7}
+
+.notice-box{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.025);padding:20px 24px;border-radius:4px;margin:28px 0;font-size:13px;color:rgba(255,255,255,.55);line-height:1.7}
+
+.footer{padding:64px 0 40px;border-top:1px solid rgba(255,255,255,.07)}
+.footer-top{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;margin-bottom:56px}
+.f-brand-name{font-size:14px;font-weight:600;letter-spacing:.04em;margin-bottom:10px}
+.f-tagline{font-size:13px;color:rgba(255,255,255,.3);line-height:1.7;max-width:260px}
+.f-col-label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.2);margin-bottom:18px}
+.f-links{display:flex;flex-direction:column;gap:10px}
+.f-links a{font-size:13px;color:rgba(255,255,255,.35);text-decoration:none;transition:color .2s}
+.f-links a:hover{color:#fff}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:28px;border-top:1px solid rgba(255,255,255,.05)}
+.f-copy{font-size:12px;color:rgba(255,255,255,.2)}
+.f-social{display:flex;gap:20px;align-items:center}
+.f-social a{font-size:12px;color:rgba(255,255,255,.3);text-decoration:none;transition:color .2s}
+.f-social a:hover{color:#fff}
+
+.menu-btn{display:none;background:none;border:none;color:#fff;cursor:pointer;padding:8px}
+.menu-btn svg{width:24px;height:24px}
+
+@media(max-width:768px){
+  .w{padding:0 20px}
+  .footer-top,.footer-bottom{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;align-items:flex-start;gap:20px}
+  .menu-btn{display:block}
+  .nav-links{position:absolute;top:60px;left:0;right:0;background:rgba(0,0,0,0.95);backdrop-filter:blur(10px);flex-direction:column;padding:32px 20px;border-bottom:1px solid rgba(255,255,255,.07);gap:24px;display:none}
+  .nav.mobile-open .nav-links{display:flex}
+  .nav.mobile-open{background:rgba(0,0,0,0.95)}
+}
+</style>
+</head>
+<body>
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+
+<nav class="nav" id="nav">
+  <div class="w"><div class="nav-inner">
+    <a href="/" class="nav-logo">Veloiz Studios</a>
+    <button class="menu-btn" id="menu-btn" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <div class="nav-links">
+      <a href="/#work">Work</a>
+      <a href="/#process">Approach</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/november">Nov Offer</a>
+      <a href="/contact">Contact</a>
+      <a href="/contact" class="nav-cta">Book A Free Call</a>
+    </div>
+  </div></div>
+</nav>
+
+<section class="page-hero">
+  <div class="w">
+    <div class="page-tag"><span class="tag-dot"></span>Legal &amp; Operational Agreement</div>
+    <h1 class="page-title">Terms of<br>Service.</h1>
+    <p class="page-sub">Last updated: November 2026. The clear, binding terms and operational standards for commissioning web design and development with Veloiz Studios.</p>
+  </div>
+</section>
+
+<section class="legal-content">
+  <div class="w">
+    
+    <div class="notice-box">
+      <strong>Commercial Notice:</strong> These Terms of Service articulate the operational, technical, and commercial model of Veloiz Studios. Specific deliverables, pricing, and deadlines for each engagement are documented in the individualized written project quotation or proposal provided to the client before commencement.
+    </div>
+
+    <h2>1. Introduction &amp; Binding Agreement</h2>
+    <p>By engaging Veloiz Studios ("Agency", "we", "us", "our") for design, software development, consulting, or related services, or by paying a project deposit, the client ("Client", "you") agrees to be bound by these Terms of Service. Any variation must be agreed in writing by both parties.</p>
+
+    <h2>2. Project Scope &amp; Packages</h2>
+    <p>Veloiz Studios offers defined commercial website packages as well as custom-scoped development:</p>
+    <ul>
+      <li><strong>Starter Website (₹4,999):</strong> Single-page premium website, custom responsive design, WhatsApp integration, contact enquiry form, Google Maps integration, basic SEO foundations, SSL configuration, one revision round, 3 months complimentary maintenance, eligible static hosting, and first-year eligible non-.com domain registration up to the ₹1,000 allowance cap.</li>
+      <li><strong>Business Website (₹9,999):</strong> Everything in Starter plus a multi-page custom architecture, gallery, testimonials, competitor research, enhanced SEO, two revision rounds, 30 days priority support, 3 months complimentary maintenance, and eligible static hosting.</li>
+      <li><strong>Custom Website / Web Application (Starting ₹19,999+):</strong> Bespoke digital solutions individually scoped and quoted based on custom functionality (e.g. appointment booking systems, user accounts, databases, CMS, admin dashboards).</li>
+    </ul>
+
+    <h2>3. Payment Schedule &amp; Invoicing</h2>
+    <p>Unless expressly stated otherwise in a written proposal:</p>
+    <ul>
+      <li><strong>Deposit:</strong> A non-refundable advance deposit of 50% of the total project development fee is required before project kickoff and asset allocation.</li>
+      <li><strong>Completion Balance:</strong> The remaining 50% balance is payable upon project completion, design sign-off, and prior to production domain cutover and final administrative handover.</li>
+      <li><strong>Taxes &amp; Currencies:</strong> All prices are quoted in Indian Rupees (INR) unless explicitly noted.</li>
+    </ul>
+
+    <h2>4. Project Timelines &amp; Delivery</h2>
+    <p>Estimated project delivery timelines (Starter: 3–7 business days; Business: 7–15 business days; Custom: 15–30+ business days) commence only upon receipt of both the advance deposit and all required client assets (content, images, logos, copy, and credentials). Timelines are estimates provided in good faith and do not constitute absolute guarantees.</p>
+
+    <h2>5. Revision Rounds</h2>
+    <p>Each package includes a structured number of revision rounds (Starter: 1 round; Business: 2 rounds). A revision round consists of a consolidated batch of feedback provided by the client on copy, visual hierarchy, color accents, or layout adjustments within the agreed project scope. Major architectural changes or new functionality outside original scope are quoted as add-ons (extra revision round at ₹499; extra page at ₹999).</p>
+
+    <h2>6. Client Responsibilities &amp; Materials</h2>
+    <p>Timely project completion depends on active client participation. The client agrees to provide all brand materials, high-resolution photographs, text copy, and necessary feedback within 5 business days of request. Unreasonable delays in client submission may result in project rescheduling or suspension.</p>
+
+    <h2>7. Content Ownership &amp; Intellectual Property Permissions</h2>
+    <p>The client warrants that all text, graphics, trademarks, photographs, and data supplied to Veloiz Studios are owned by the client or that the client holds all necessary legal licenses and permissions to use them. The client agrees to indemnify and hold harmless Veloiz Studios from any third-party claims or copyright infringement arising from client-provided materials.</p>
+
+    <h2>8. Custom Domain Ownership &amp; GoDaddy Registration Model</h2>
+    <p>Veloiz Studios operates on an absolute <strong>client-ownership model</strong> for all custom domains:</p>
+    <ul>
+      <li>Domains are registered using the client's own personal or business GoDaddy account.</li>
+      <li>The client maintains 100% legal ownership, administrative rights, DNS management, and billing control.</li>
+      <li>Veloiz Studios <strong>never</strong> asks for your account password, SMS one-time passwords (OTPs), or payment card details.</li>
+      <li>Veloiz will never register client domains under an agency master account unless explicitly contracted in writing.</li>
+    </ul>
+
+    <h2>9. Domain Allowance &amp; Double-Charge Protection</h2>
+    <p>For eligible Starter and Business packages, Veloiz Studios includes an allowance of up to <strong>₹1,000 (inclusive of applicable taxes)</strong> for the first year of registration of one eligible standard non-.com domain (such as .in or .co.in):</p>
+    <ul>
+      <li><strong>Credit Mechanism:</strong> When the client purchases the domain directly on GoDaddy, the actual checkout amount (up to ₹1,000) is credited against the outstanding development fee payable to Veloiz Studios, ensuring the client is never charged twice.</li>
+      <li><strong>.com Exclusion:</strong> Registration for .com domains is excluded from the included domain allowance due to registrar price volatility. The client pays the registrar's current .com price directly, and the standard agency development fee remains payable.</li>
+      <li><strong>Premium Domains:</strong> Premium-priced, auctioned, or brokerage domains are strictly excluded from the allowance.</li>
+    </ul>
+
+    <h2>10. Domain Renewals</h2>
+    <p>The included domain allowance covers the initial one-year term only. Starting in Year 2, domain renewal fees are billed directly by GoDaddy to the client's payment method on file. The client is solely responsible for maintaining active payment details and deciding renewal terms.</p>
+
+    <h2>11. Static Website Hosting</h2>
+    <p>Starter and Business website packages include static website hosting and deployment for eligible brochure-style websites on suitable modern free hosting tiers (such as Cloudflare Pages). Hosting is subject to the upstream provider's terms, usage quotas, and service availability. Veloiz Studios does not guarantee infinite permanent free hosting should provider commercial models change, and free-tier hosting does not carry an uptime Service Level Agreement (SLA).</p>
+
+    <h2>12. Dynamic Architecture &amp; Third-Party Services</h2>
+    <p>Websites requiring dynamic server execution, databases, user authentication, customer portals, or live booking engines require dedicated infrastructure (e.g. Cloudflare Workers, serverless compute, managed databases, transactional email). Such infrastructure is scoped, estimated, and approved in writing by the client prior to provisioning. The client directly owns and pays for any required recurring third-party subscriptions.</p>
+
+    <h2>13. Maintenance &amp; Care Plan Terms</h2>
+    <p>Every eligible website package includes <strong>three months of complimentary maintenance</strong> post-launch. Following this period, clients may voluntarily opt into our Care Plan at <strong>₹499 per month</strong> for ongoing basic technical monitoring and minor corrections. Enrolment is entirely optional; there is no automatic billing. Declining the Care Plan does <em>not</em> terminate or interrupt the client’s eligible static hosting arrangement.</p>
+
+    <h2>14. Project Handover &amp; Final Testing</h2>
+    <p>Upon receipt of the final balance payment, Veloiz Studios completes DNS cutover, verifies SSL issuance, checks mobile ergonomics, and transfers administrative documentation. Business package clients receive 30 days of priority post-handover support for bug fixes within the agreed scope.</p>
+
+    <h2>15. Intellectual Property &amp; Portfolio Rights</h2>
+    <p>Upon full settlement of all project invoices, the intellectual property rights to the custom HTML, CSS, client-side code, and final visual design created for the client transfer to the client. Veloiz Studios reserves the irrevocable right to display screenshots, links, and case studies of the completed work in our commercial portfolio, marketing presentations, and social channels, unless governed by an executed Non-Disclosure Agreement (NDA).</p>
+
+    <h2>16. Cancellation &amp; Refund Policy</h2>
+    <p>Because web development involves immediate allocation of creative and technical labour upon agreement:</p>
+    <ul>
+      <li>The 50% project deposit is non-refundable once work has commenced.</li>
+      <li>If a project is cancelled by the client prior to completion, the client remains responsible for payment proportional to the milestones achieved and time expended up to that point.</li>
+      <li>Completed and delivered custom digital assets, domain allowances, and live deployments are non-refundable.</li>
+    </ul>
+
+    <h2>17. Limitation of Liability</h2>
+    <p>To the maximum extent permitted by applicable law, Veloiz Studios shall not be liable for any indirect, incidental, special, or consequential damages, including loss of business profits, data loss, server downtime, or registrar administrative actions. Our aggregate liability arising under any project agreement shall not exceed the total fees actually received by Veloiz Studios for that specific project.</p>
+
+    <h2>18. Contact Information</h2>
+    <p>For questions regarding these Terms of Service, please contact our team at <a href="mailto:moizshaikh.develops@gmail.com" style="color:#fff">moizshaikh.develops@gmail.com</a> or message us on WhatsApp at <a href="https://wa.me/919272376594" target="_blank" style="color:#fff">+91 92723 76594</a>.</p>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="w">
+    <div class="footer-top">
+      <div>
+        <div class="f-brand-name">Veloiz Studios</div>
+        <p class="f-tagline">We build websites that mean business. Sharp design, real results.</p>
+      </div>
+      <div>
+        <div class="f-col-label">Commercial &amp; Legal</div>
+        <div class="f-links">
+          <a href="/#pricing">Website Packages</a>
+          <a href="/hosting-domain-policy">Hosting, Domain &amp; Care Policy</a>
+          <a href="/terms">Terms of Service</a>
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/contact">Book a Free Call</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
+        <span class="f-copy">&copy; 2026 Veloiz Studios. All rights reserved.</span>
+        <a href="/hosting-domain-policy" style="font-size:12px;color:rgba(255,255,255,.3);text-decoration:none">Hosting &amp; Domain Policy</a>
+        <a href="/terms" style="font-size:12px;color:rgba(255,255,255,.6);text-decoration:none">Terms &amp; Conditions</a>
+        <a href="/privacy" style="font-size:12px;color:rgba(255,255,255,.3);text-decoration:none">Privacy Policy</a>
+      </div>
+      <div class="f-social">
+        <a href="https://www.instagram.com/veloizstudios/" target="_blank">Instagram</a>
+        <a href="https://www.linkedin.com/company/veloiz-studios/" target="_blank">LinkedIn</a>
+        <a href="/" class="f-back">&larr; back to home</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+const dot=document.getElementById('cur-dot'),ring=document.getElementById('cur-ring');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px'});
+(function animR(){
+  if (window.innerWidth >= 768) {
+    rx+=(mx-rx)*.1;ry+=(my-ry)*.1;
+    ring.style.left=rx+'px';ring.style.top=ry+'px';
+  }
+  requestAnimationFrame(animR);
+})();
+document.querySelectorAll('a,button').forEach(el=>{
+  el.addEventListener('mouseenter',()=>document.body.classList.add('hovering'));
+  el.addEventListener('mouseleave',()=>document.body.classList.remove('hovering'));
+});
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('scrolled',scrollY>50));
+
+const menuBtn=document.getElementById('menu-btn');
+if(menuBtn){
+  menuBtn.addEventListener('click',()=>document.getElementById('nav').classList.toggle('mobile-open'));
+  document.querySelectorAll('.nav-links a').forEach(l=>l.addEventListener('click',()=>document.getElementById('nav').classList.remove('mobile-open')));
+}
+</script>
+</body>
+</html>

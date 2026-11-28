@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <title>Privacy Policy — Veloiz Studios</title>
+  <meta name="description" content="Official Privacy Policy for Veloiz Studios. How we collect, handle, and protect your information across our website, consultation forms, and client communications.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://veloizstudios.in/privacy">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#000;color:#fff;font-family:'Inter',sans-serif;font-size:15px;line-height:1.7;overflow-x:hidden}
+.w{max-width:1060px;margin:0 auto;padding:0 40px}
+#cur-dot{position:fixed;width:7px;height:7px;background:#fff;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:difference}
+#cur-ring{position:fixed;width:30px;height:30px;border:1px solid rgba(255,255,255,.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .25s,height .25s,background .25s;mix-blend-mode:difference}
+body.hovering #cur-ring{width:44px;height:44px;background:rgba(255,255,255,.06)}
+body.hovering #cur-dot{transform:translate(-50%,-50%) scale(0)}
+
+.nav{position:fixed;top:0;left:0;right:0;z-index:500;border-bottom:1px solid transparent;transition:background .4s,border-color .4s}
+.nav.scrolled{background:rgba(0,0,0,.82);backdrop-filter:blur(14px);border-bottom-color:rgba(255,255,255,.07)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-logo{font-size:14px;font-weight:600;letter-spacing:.04em;color:#fff;text-decoration:none;transition:letter-spacing .3s}
+.nav-logo:hover{letter-spacing:.1em}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{color:rgba(255,255,255,.45);font-size:13px;text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:#fff}
+.nav-cta{border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.75);padding:8px 18px;font-size:12px;border-radius:100px;transition:all .2s;text-decoration:none}
+.nav-cta:hover{border-color:rgba(255,255,255,.6);color:#fff}
+
+.page-hero{padding:140px 0 72px;border-bottom:1px solid rgba(255,255,255,.07)}
+.page-tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.1);padding:5px 14px;border-radius:100px;font-size:12px;color:rgba(255,255,255,.5);margin-bottom:32px;background:rgba(255,255,255,.04)}
+.tag-dot{width:6px;height:6px;background:#4ade80;border-radius:50%;display:inline-block}
+.page-title{font-size:clamp(38px,5.5vw,72px);font-weight:600;line-height:1.05;letter-spacing:-.04em;margin-bottom:20px}
+.page-sub{font-size:16px;color:rgba(255,255,255,.45);max-width:580px;line-height:1.75}
+
+.legal-content{padding:80px 0 120px;max-width:780px;margin:0 auto}
+.legal-content h2{font-size:22px;font-weight:600;margin:44px 0 16px;letter-spacing:-.02em;color:#fff;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.07)}
+.legal-content p{color:rgba(255,255,255,.65);margin-bottom:16px;font-size:15px;line-height:1.8}
+.legal-content strong{color:#fff}
+.legal-content ul{margin:12px 0 24px 20px;color:rgba(255,255,255,.65)}
+.legal-content li{margin-bottom:10px;line-height:1.7}
+
+.notice-box{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.025);padding:20px 24px;border-radius:4px;margin:28px 0;font-size:13px;color:rgba(255,255,255,.55);line-height:1.7}
+
+.footer{padding:64px 0 40px;border-top:1px solid rgba(255,255,255,.07)}
+.footer-top{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;margin-bottom:56px}
+.f-brand-name{font-size:14px;font-weight:600;letter-spacing:.04em;margin-bottom:10px}
+.f-tagline{font-size:13px;color:rgba(255,255,255,.3);line-height:1.7;max-width:260px}
+.f-col-label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.2);margin-bottom:18px}
+.f-links{display:flex;flex-direction:column;gap:10px}
+.f-links a{font-size:13px;color:rgba(255,255,255,.35);text-decoration:none;transition:color .2s}
+.f-links a:hover{color:#fff}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:28px;border-top:1px solid rgba(255,255,255,.05)}
+.f-copy{font-size:12px;color:rgba(255,255,255,.2)}
+.f-social{display:flex;gap:20px;align-items:center}
+.f-social a{font-size:12px;color:rgba(255,255,255,.3);text-decoration:none;transition:color .2s}
+.f-social a:hover{color:#fff}
+
+.menu-btn{display:none;background:none;border:none;color:#fff;cursor:pointer;padding:8px}
+.menu-btn svg{width:24px;height:24px}
+
+@media(max-width:768px){
+  .w{padding:0 20px}
+  .footer-top,.footer-bottom{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;align-items:flex-start;gap:20px}
+  .menu-btn{display:block}
+  .nav-links{position:absolute;top:60px;left:0;right:0;background:rgba(0,0,0,0.95);backdrop-filter:blur(10px);flex-direction:column;padding:32px 20px;border-bottom:1px solid rgba(255,255,255,.07);gap:24px;display:none}
+  .nav.mobile-open .nav-links{display:flex}
+  .nav.mobile-open{background:rgba(0,0,0,0.95)}
+}
+</style>
+</head>
+<body>
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+
+<nav class="nav" id="nav">
+  <div class="w"><div class="nav-inner">
+    <a href="/" class="nav-logo">Veloiz Studios</a>
+    <button class="menu-btn" id="menu-btn" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <div class="nav-links">
+      <a href="/#work">Work</a>
+      <a href="/#process">Approach</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/november">Nov Offer</a>
+      <a href="/contact">Contact</a>
+      <a href="/contact" class="nav-cta">Book A Free Call</a>
+    </div>
+  </div></div>
+</nav>
+
+<section class="page-hero">
+  <div class="w">
+    <div class="page-tag"><span class="tag-dot"></span>Privacy &amp; Data Transparency</div>
+    <h1 class="page-title">Privacy<br>Policy.</h1>
+    <p class="page-sub">Last updated: November 2026. Exactly how Veloiz Studios collects, stores, and respects your business and personal data based on our actual technical systems.</p>
+  </div>
+</section>
+
+<section class="legal-content">
+  <div class="w">
+
+    <div class="notice-box">
+      <strong>Transparency Notice:</strong> This Privacy Policy accurately reflects the real technical architecture and data collection mechanisms deployed on veloizstudios.in. We collect only what is necessary to evaluate your project, prepare for calls, and build your digital solution.
+    </div>
+
+    <h2>1. Information We Collect</h2>
+    <p>When you interact with Veloiz Studios through our consultation booking workflow on <a href="/contact" style="color:#fff">contact.html</a>, we collect the information you voluntarily submit:</p>
+    <ul>
+      <li><strong>Contact Information:</strong> Your full name, WhatsApp/phone number, and business email address.</li>
+      <li><strong>Business Information:</strong> Your business or project name, commercial industry category (e.g. Salon, Cafe, Healthcare, E-Commerce, Real Estate), and current website URL (if one exists).</li>
+      <li><strong>Project Parameters:</strong> Your selected budget tier (Starter ₹4,999, Business ₹9,999, Custom ₹19,999+, or November Offer), project requirements, and success goals.</li>
+    </ul>
+
+    <h2>2. Technical Data Flows &amp; Storage</h2>
+    <p>Our website processes your submitted details through the following specific technical paths:</p>
+    <ul>
+      <li><strong>Local Storage Client Backup:</strong> For data integrity and user convenience, submitted form entries are stored locally on your device in browser <code>localStorage</code> under the key <code>veloiz_leads</code>. This ensures you do not lose project context in the event of an unexpected network interruption.</li>
+      <li><strong>Third-Party Appointment Scheduling (Calendly):</strong> Upon form submission, our script transfers your name, email, and formatted project context directly into our Calendly scheduling integration via query parameters (<code>https://calendly.com/moizshaikh-develops</code>) so we come fully briefed to your 15-minute consultation.</li>
+      <li><strong>Direct WhatsApp Communication:</strong> When you click our floating WhatsApp action buttons or campaign enquiry links (<code>wa.me/919272376594</code>), your device launches the WhatsApp application to initiate encrypted peer-to-peer messaging directly with our design leads.</li>
+    </ul>
+
+    <h2>3. How We Use Your Information</h2>
+    <p>We use your information exclusively for legitimate commercial and project execution purposes:</p>
+    <ul>
+      <li>Reviewing your website requirements before scheduling discovery consultations.</li>
+      <li>Generating personalized, scope-specific project proposals and cost estimates.</li>
+      <li>Communicating with you via WhatsApp, email, or telephone regarding your project.</li>
+      <li>Issuing invoices, project contracts, and handover documentation upon engagement.</li>
+    </ul>
+
+    <h2>4. Data Sharing &amp; Non-Disclosure</h2>
+    <p>Veloiz Studios does not sell, rent, trade, or monetize your personal or business data to third parties. We do not use third-party behavioral advertising pixels or invasive remarketing scripts. Information is shared only with necessary service platforms (such as Calendly for calendar synchronization and our web hosting infrastructure) strictly to fulfill client services.</p>
+
+    <h2>5. Third-Party Links &amp; External Services</h2>
+    <p>Our website references external services, including GoDaddy (for client-owned domain registrations), Cloudflare (for edge content delivery), Calendly, WhatsApp, GitHub, LinkedIn, and Instagram. These independent platforms maintain their own respective privacy policies, which govern any data you share directly with them.</p>
+
+    <h2>6. Your Data Rights</h2>
+    <p>You have the right to inspect, correct, or request the deletion of any personal consultation records held by Veloiz Studios. To request a review or erasure of your inquiry data, simply contact us at <a href="mailto:moizshaikh.develops@gmail.com" style="color:#fff">moizshaikh.develops@gmail.com</a>.</p>
+
+    <h2>7. Compliance &amp; Policy Review</h2>
+    <p>Veloiz Studios operates out of Pune, Maharashtra, India. We are committed to ethical data practices and transparency. If you require a custom Non-Disclosure Agreement (NDA) or corporate data handling agreement prior to sharing proprietary project requirements, we will gladly execute our standard mutual NDA upon request.</p>
+
+    <h2>8. Contacting Us</h2>
+    <p>For questions or feedback regarding this Privacy Policy, please email our lead developer at <a href="mailto:moizshaikh.develops@gmail.com" style="color:#fff">moizshaikh.develops@gmail.com</a> or message us on WhatsApp at <a href="https://wa.me/919272376594" target="_blank" style="color:#fff">+91 92723 76594</a>.</p>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="w">
+    <div class="footer-top">
+      <div>
+        <div class="f-brand-name">Veloiz Studios</div>
+        <p class="f-tagline">We build websites that mean business. Sharp design, real results.</p>
+      </div>
+      <div>
+        <div class="f-col-label">Commercial &amp; Legal</div>
+        <div class="f-links">
+          <a href="/#pricing">Website Packages</a>
+          <a href="/hosting-domain-policy">Hosting, Domain &amp; Care Policy</a>
+          <a href="/terms">Terms of Service</a>
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/contact">Book a Free Call</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
+        <span class="f-copy">&copy; 2026 Veloiz Studios. All rights reserved.</span>
+        <a href="/hosting-domain-policy" style="font-size:12px;color:rgba(255,255,255,.3);text-decoration:none">Hosting &amp; Domain Policy</a>
+        <a href="/terms" style="font-size:12px;color:rgba(255,255,255,.3);text-decoration:none">Terms &amp; Conditions</a>
+        <a href="/privacy" style="font-size:12px;color:rgba(255,255,255,.6);text-decoration:none">Privacy Policy</a>
+      </div>
+      <div class="f-social">
+        <a href="https://www.instagram.com/veloizstudios/" target="_blank">Instagram</a>
+        <a href="https://www.linkedin.com/company/veloiz-studios/" target="_blank">LinkedIn</a>
+        <a href="/" class="f-back">&larr; back to home</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+const dot=document.getElementById('cur-dot'),ring=document.getElementById('cur-ring');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px'});
+(function animR(){
+  if (window.innerWidth >= 768) {
+    rx+=(mx-rx)*.1;ry+=(my-ry)*.1;
+    ring.style.left=rx+'px';ring.style.top=ry+'px';
+  }
+  requestAnimationFrame(animR);
+})();
+document.querySelectorAll('a,button').forEach(el=>{
+  el.addEventListener('mouseenter',()=>document.body.classList.add('hovering'));
+  el.addEventListener('mouseleave',()=>document.body.classList.remove('hovering'));
+});
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('scrolled',scrollY>50));
+
+const menuBtn=document.getElementById('menu-btn');
+if(menuBtn){
+  menuBtn.addEventListener('click',()=>document.getElementById('nav').classList.toggle('mobile-open'));
+  document.querySelectorAll('.nav-links a').forEach(l=>l.addEventListener('click',()=>document.getElementById('nav').classList.remove('mobile-open')));
+}
+</script>
+</body>
+</html>
