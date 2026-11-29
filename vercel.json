@@ -65,6 +65,14 @@
     {
       "source": "/bella-beauty-studio/",
       "destination": "/bella-beauty-studio.html"
+    },
+    {
+      "source": "/apex-performance-club",
+      "destination": "/apex-performance-club.html"
+    },
+    {
+      "source": "/apex-performance-club/",
+      "destination": "/apex-performance-club.html"
     }
   ]
 }
