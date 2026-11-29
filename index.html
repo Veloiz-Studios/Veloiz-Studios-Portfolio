@@ -125,7 +125,7 @@ body.hovering #cur-dot{transform:translate(-50%,-50%) scale(0)}
 .nav{position:fixed;top:0;left:0;right:0;z-index:500;padding:0;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
 .nav.scrolled{background:rgba(0,0,0,0.82);backdrop-filter:blur(14px);border-bottom-color:rgba(255,255,255,0.07)}
 .nav-inner{display:flex;align-items:center;justify-content:space-between;height:60px}
-.nav-logo{font-size:14px;font-weight:600;letter-spacing:.04em;color:#fff;cursor:pointer;transition:letter-spacing .3s}
+.nav-logo{font-size:14px;font-weight:600;letter-spacing:.04em;color:#fff;cursor:pointer;transition:letter-spacing .3s;text-decoration:none}
 .nav-logo:hover{letter-spacing:.1em}
 .nav-links{display:flex;gap:32px;align-items:center}
 .nav-links a{color:rgba(255,255,255,.45);font-size:13px;text-decoration:none;transition:color .2s;cursor:pointer}
@@ -421,10 +421,10 @@ body.hovering #cur-dot{transform:translate(-50%,-50%) scale(0)}
   <div id="cur-dot"></div>
   <div id="cur-ring"></div>
 
-  <!-- NAV -->
+    <!-- NAV -->
   <nav class="nav" id="nav">
     <div class="w"><div class="nav-inner">
-      <span class="nav-logo">Veloiz Studios</span>
+      <a href="/" class="nav-logo">Veloiz Studios</a>
       <button class="menu-btn" id="menu-btn" aria-label="Menu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
