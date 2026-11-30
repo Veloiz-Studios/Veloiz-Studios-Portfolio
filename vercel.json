@@ -73,6 +73,14 @@
     {
       "source": "/apex-performance-club/",
       "destination": "/apex-performance-club.html"
+    },
+    {
+      "source": "/hearth-and-grain",
+      "destination": "/hearth-and-grain.html"
+    },
+    {
+      "source": "/hearth-and-grain/",
+      "destination": "/hearth-and-grain.html"
     }
   ]
 }
