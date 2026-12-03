@@ -1,15 +1,19 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "rewrites": [
+  "redirects": [
     {
       "source": "/november",
-      "destination": "/november.html"
+      "destination": "/#pricing",
+      "permanent": false
     },
     {
       "source": "/november/",
-      "destination": "/november.html"
-    },
+      "destination": "/#pricing",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
     {
       "source": "/hosting-domain-policy",
       "destination": "/hosting-domain-policy.html"

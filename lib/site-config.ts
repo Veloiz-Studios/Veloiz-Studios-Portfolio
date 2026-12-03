@@ -65,17 +65,6 @@ export interface AddOnConfig {
   description: string;
 }
 
-export interface CampaignOffer {
-  id: string;
-  name: string;
-  price: number;
-  priceFormatted: string;
-  domainIncluded: boolean;
-  deliveryTimeline: string;
-  features: string[];
-  domainNote?: string;
-}
-
 export interface SiteConfig {
   brand: {
     name: string;
@@ -102,14 +91,6 @@ export interface SiteConfig {
   hostingPolicy: HostingPolicyConfig;
   maintenancePolicy: MaintenancePolicyConfig;
   addOns: AddOnConfig[];
-  campaign: {
-    name: string;
-    slug: string;
-    tagline: string;
-    subtext: string;
-    basic: CampaignOffer;
-    premium: CampaignOffer;
-  };
 }
 
 export const SITE_CONFIG: SiteConfig = {
@@ -302,49 +283,7 @@ export const SITE_CONFIG: SiteConfig = {
       priceFormatted: "₹499/month",
       description: "Ongoing basic technical maintenance, availability checks, and minor updates after your 3 free months."
     }
-  ],
-
-  campaign: {
-    name: "No-Nonsense November",
-    slug: "november",
-    tagline: "Your business deserves more than a social media page.",
-    subtext: "Get a professionally designed business website at an affordable one-time price — this November only.",
-    basic: {
-      id: "nov-basic",
-      name: "Basic Website",
-      price: 999,
-      priceFormatted: "₹999",
-      domainIncluded: false,
-      deliveryTimeline: "3–5 business days",
-      features: [
-        "Professional one-page website",
-        "Business introduction & details",
-        "Services showcase",
-        "Mobile-responsive design",
-        "WhatsApp enquiry button",
-        "Eligible static hosting and deployment included",
-        "Domain registration not included (use free subdomain or purchase own domain)"
-      ]
-    },
-    premium: {
-      id: "nov-premium",
-      name: "Premium Website",
-      price: 1999,
-      priceFormatted: "₹1,999",
-      domainIncluded: true,
-      deliveryTimeline: "5–7 business days",
-      features: [
-        "Custom-designed one-page website",
-        "Dedicated Services, About & Contact sections",
-        "Mobile-responsive layout",
-        "WhatsApp enquiry button",
-        "Standard contact enquiry form integration",
-        "Eligible static hosting and deployment included",
-        "First-year standard non-.com domain included within ₹1,000 allowance cap inc. tax"
-      ],
-      domainNote: "Domain registration completed through client's GoDaddy account. .com and premium domains excluded."
-    }
-  }
+  ]
 };
 
 export default SITE_CONFIG;
